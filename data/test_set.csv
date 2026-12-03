@@ -1,0 +1,101 @@
+id,sentence,answer
+1,The AoN was approved before procurement began.,Acceptance of Necessity
+2,The committee recorded the AoN in its minutes.,Acceptance of Necessity
+3,The project cannot proceed without an AoN.,Acceptance of Necessity
+4,Officials submitted the AoN for formal approval.,Acceptance of Necessity
+5,The acquisition plan received its AoN last week.,Acceptance of Necessity
+6,Officials reviewed the GSQR for the new vehicle.,General Staff Qualitative Requirements
+7,The engineers revised the GSQR after field trials.,General Staff Qualitative Requirements
+8,Every supplier must meet the GSQR requirements.,General Staff Qualitative Requirements
+9,The team compared the proposal against the GSQR.,General Staff Qualitative Requirements
+10,The updated GSQR defines the equipment's operational needs.,General Staff Qualitative Requirements
+11,The partners signed a ToT agreement.,Transfer of Technology
+12,The ToT plan includes training for local engineers.,Transfer of Technology
+13,The manufacturer proposed ToT for maintenance systems.,Transfer of Technology
+14,The contract describes the ToT obligations.,Transfer of Technology
+15,The project aims to complete ToT within two years.,Transfer of Technology
+16,The department issued an RFI to potential vendors.,Request for Information
+17,Responses to the RFI are due on Friday.,Request for Information
+18,The RFI gathered information about available systems.,Request for Information
+19,Several companies replied to the RFI.,Request for Information
+20,The procurement team published an RFI online.,Request for Information
+21,The agency released an RFP for the communications system.,Request for Proposal
+22,The RFP invites commercial offers from qualified firms.,Request for Proposal
+23,The supplier prepared a response to the RFP.,Request for Proposal
+24,The RFP outlines the project scope and submission date.,Request for Proposal
+25,The committee evaluated bids submitted under the RFP.,Request for Proposal
+26,The buyer sent an RFQ to three suppliers.,Request for Quotation
+27,The RFQ requests unit prices for replacement parts.,Request for Quotation
+28,The vendor returned its RFQ response this morning.,Request for Quotation
+29,The procurement office issued an RFQ for test equipment.,Request for Quotation
+30,The RFQ compares prices for the same specification.,Request for Quotation
+31,The L1 bidder was selected after evaluation.,Lowest Bidder
+32,The review confirmed that the L1 bidder met all criteria.,Lowest Bidder
+33,Officials announced the L1 result after opening the bids.,Lowest Bidder
+34,The L1 bidder offered the lowest evaluated price.,Lowest Bidder
+35,The contract was awarded to the eligible L1 bidder.,Lowest Bidder
+36,DAC approved the acquisition proposal.,Defence Acquisition Council
+37,The DAC meeting considered several procurement cases.,Defence Acquisition Council
+38,Officials presented the project to DAC for review.,Defence Acquisition Council
+39,DAC issued a decision on the defence purchase.,Defence Acquisition Council
+40,The proposal is awaiting a DAC review.,Defence Acquisition Council
+41,The MoD published updated procurement guidance.,Ministry of Defence
+42,The MoD reviewed the request from the service.,Ministry of Defence
+43,The report was submitted to the MoD for approval.,Ministry of Defence
+44,The MoD coordinated the acquisition process.,Ministry of Defence
+45,The MoD announced the revised policy yesterday.,Ministry of Defence
+46,DRDO tested the prototype in a controlled trial.,Defence Research and Development Organisation
+47,The new sensor was developed by DRDO.,Defence Research and Development Organisation
+48,DRDO researchers shared the results of the evaluation.,Defence Research and Development Organisation
+49,The project team consulted DRDO on the design.,Defence Research and Development Organisation
+50,DRDO began work on an indigenous communications system.,Defence Research and Development Organisation
+51,DAP provides the framework for defence acquisitions.,Defence Acquisition Procedure
+52,The team checked the purchase against DAP 2020.,Defence Acquisition Procedure
+53,Officials followed DAP during the procurement review.,Defence Acquisition Procedure
+54,The latest DAP update clarifies the approval process.,Defence Acquisition Procedure
+55,Training covered the main stages of DAP.,Defence Acquisition Procedure
+56,The IDDM category supports indigenous design and production.,Indigenously Designed Developed and Manufactured
+57,The proposal qualified under the IDDM category.,Indigenously Designed Developed and Manufactured
+58,The company described its platform as an IDDM product.,Indigenously Designed Developed and Manufactured
+59,Officials assessed local content under IDDM rules.,Indigenously Designed Developed and Manufactured
+60,The project aims to meet the IDDM procurement criteria.,Indigenously Designed Developed and Manufactured
+61,The OEM supplied the original maintenance manuals.,Original Equipment Manufacturer
+62,The buyer contacted the OEM for technical support.,Original Equipment Manufacturer
+63,The OEM confirmed the delivery schedule.,Original Equipment Manufacturer
+64,The system was purchased directly from the OEM.,Original Equipment Manufacturer
+65,The OEM provided a warranty for the equipment.,Original Equipment Manufacturer
+66,The PSU expanded its manufacturing capacity.,Public Sector Undertaking
+67,The project was awarded to a government-owned PSU.,Public Sector Undertaking
+68,The PSU reported its annual production figures.,Public Sector Undertaking
+69,Several engineers joined the defence PSU this year.,Public Sector Undertaking
+70,The PSU opened a new facility for assembly.,Public Sector Undertaking
+71,HAL completed the aircraft's scheduled maintenance.,Hindustan Aeronautics Limited
+72,The new helicopter was delivered by HAL.,Hindustan Aeronautics Limited
+73,HAL announced progress on its production line.,Hindustan Aeronautics Limited
+74,The service requested spare parts from HAL.,Hindustan Aeronautics Limited
+75,HAL engineers inspected the aircraft after testing.,Hindustan Aeronautics Limited
+76,BEL supplied the radar components for the project.,Bharat Electronics Limited
+77,The communications system was developed by BEL.,Bharat Electronics Limited
+78,BEL received an order for electronic equipment.,Bharat Electronics Limited
+79,The team visited BEL to review production.,Bharat Electronics Limited
+80,BEL delivered the equipment ahead of schedule.,Bharat Electronics Limited
+81,The DPSU submitted a proposal for the contract.,Defence Public Sector Undertaking
+82,The policy supports production by a DPSU.,Defence Public Sector Undertaking
+83,Officials met with the DPSU to discuss delivery.,Defence Public Sector Undertaking
+84,The DPSU invested in a modern testing facility.,Defence Public Sector Undertaking
+85,The report compared output across each DPSU.,Defence Public Sector Undertaking
+86,AI assisted analysts with image classification.,Artificial Intelligence
+87,The project uses AI to identify unusual activity.,Artificial Intelligence
+88,Researchers evaluated an AI tool for document review.,Artificial Intelligence
+89,The system applies AI to support decision making.,Artificial Intelligence
+90,The team discussed responsible use of AI.,Artificial Intelligence
+91,ML models were trained using historical maintenance data.,Machine Learning
+92,The project uses ML to predict equipment failures.,Machine Learning
+93,Analysts compared two ML approaches.,Machine Learning
+94,The team evaluated an ML model on new records.,Machine Learning
+95,ML can identify patterns in large datasets.,Machine Learning
+96,NLP tools helped process technical reports.,Natural Language Processing
+97,The team used NLP to extract terms from documents.,Natural Language Processing
+98,NLP can classify feedback written in natural language.,Natural Language Processing
+99,Researchers tested an NLP model on defence documents.,Natural Language Processing
+100,The application applies NLP to understand user queries.,Natural Language Processing
